@@ -1,0 +1,3 @@
+# Capítulo 2: Estructura
+
+Definimos la estructura del libro.
